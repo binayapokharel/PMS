@@ -146,3 +146,72 @@
     transform: translateY(-6px) rotate(-45deg);
   }
 }
+
+/* Action Icons Container */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Plus Icon */
+.nav-plus {
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-plus:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: rotate(90deg);
+}
+
+/* Update existing cart styles */
+.nav-cart {
+  position: relative;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-cart:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+.cart-count {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  background-color: #ff4757;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile responsive for actions */
+@media (max-width: 768px) {
+  .nav-actions {
+    gap: 10px;
+    margin-right: 10px;
+  }
+  
+  .nav-plus,
+  .nav-cart {
+    padding: 6px;
+  }
+}
